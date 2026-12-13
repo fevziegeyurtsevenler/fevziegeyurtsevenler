@@ -27,6 +27,7 @@ Learn more: [altaysec.com.tr](https://altaysec.com.tr) · [AI security](https://
 `[ OPEN SOURCE ]`
 
 - **AltayBench**: 100K-item benchmark for LLM guardrails. [Dataset on Hugging Face](https://huggingface.co/datasets/AltaySec/altaybench) · [Code on GitHub](https://github.com/fevziegeyurtsevenler/altaybench)
+- **AltayBench-LLM**: Turkish safety benchmark for language models: refusal, over-refusal and prompt injection on 14,037 prompts. [Dataset on Hugging Face](https://huggingface.co/datasets/AltaySec/altaybench-llm) · [Code on GitHub](https://github.com/fevziegeyurtsevenler/altaybench-llm)
 - **[awesome-ai-security-tr](https://github.com/fevziegeyurtsevenler/awesome-ai-security-tr)**: Turkish AI security resource list.
 - **[owasp-llm-top10-2026-tr](https://github.com/fevziegeyurtsevenler/owasp-llm-top10-2026-tr)**: OWASP LLM Top 10 2026, Turkish and machine-readable. Unofficial community edition.
 - **[turkish-llm-guardrail-set](https://github.com/fevziegeyurtsevenler/turkish-llm-guardrail-set)**: Turkish evaluation set for LLM guardrails.
