@@ -1,20 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Fevzi Ege Yurtsevenler, Co-founder and CEO, AltaySec">
-</picture>
+<img src="assets/hero.jpg" width="100%" alt="Fevzi Ege Yurtsevenler, Co-founder and CEO, AltaySec">
 
-*Kurucu ortak ve CEO, AltaySec. AltaySec, LLM uygulamaları ve yapay zekâ ajanları için güvenlik geliştirir.*
+*Kurucu ortak ve CEO, AltaySec. AltaySec, yapay zekânın güvenlik katmanını geliştirir.*
 
 ## AltaySec
 
-`[ PRODUCTS ]`
+**Products**
 
 - **[Guardian](https://altaysec.com.tr/urunler/guardian)**: runtime security gateway for LLM applications. Works with major LLM provider APIs through one `base_url` change. Covers prompt injection, jailbreaks, risky agent actions and Turkish personal data masking.
 - **[Guardian Edge](https://altaysec.com.tr/urunler/guardian-edge)**: browser-side data masking while employees use ChatGPT, Gemini and other AI assistants. Chrome extension.
 
 Status: pilot program.
 
-`[ SERVICES ]`
+**Services**
 
 - **[LLM penetration testing and AI red teaming](https://altaysec.com.tr/en/llm-pentest)**
 - **[AI security consulting](https://altaysec.com.tr/en/services)**
@@ -23,8 +20,6 @@ Status: pilot program.
 Learn more: [altaysec.com.tr](https://altaysec.com.tr) · [AI security](https://altaysec.com.tr/en/ai-security) · [Products](https://altaysec.com.tr/en/products) · [Services](https://altaysec.com.tr/en/services)
 
 ## Open research
-
-`[ OPEN SOURCE ]`
 
 - **AltayBench**: 100K-item benchmark for LLM guardrails. [Dataset on Hugging Face](https://huggingface.co/datasets/AltaySec/altaybench) · [Code on GitHub](https://github.com/fevziegeyurtsevenler/altaybench)
 - **AltayBench-LLM**: Turkish safety benchmark for language models: refusal, over-refusal and prompt injection on 14,037 prompts. [Dataset on Hugging Face](https://huggingface.co/datasets/AltaySec/altaybench-llm) · [Code on GitHub](https://github.com/fevziegeyurtsevenler/altaybench-llm)
